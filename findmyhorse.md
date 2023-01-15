@@ -1,0 +1,3 @@
+`/findmyhorse`
+`/fmh`
+`/find`
